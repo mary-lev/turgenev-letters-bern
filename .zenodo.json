@@ -1,0 +1,40 @@
+{
+  "title": "Two letters by Ivan Turgenev in the Swiss Literary Archives (1860 and 1877): identification of the recipients, TEI transcriptions and Russian translations",
+  "upload_type": "dataset",
+  "description": "<p>This scholarly digital edition presents two letters by Ivan Turgenev from the Hans Rhyn autograph collection in the Swiss Literary Archives (SLA), Bern. Both have been digitised and are listed in the catalogue as letters to unidentified recipients (“an N.N.”). Neither letter was found in the volumes of the two Academy editions examined for this publication.</p><p>The first letter concerns Turgenev's efforts to obtain a hunting dog through the good offices of the poet Afanasy Fet. The second documents his involvement in correcting the proofs of a French translation of his story «Бретер» (<em>Le Ferrailleur</em>).</p><ol type=\"1\"><li>Soden, 22 June 1860, in German (SLA-Rhyn-10-p/01). Recipient: Georg August Baur (1797–1877), senior forestry official in Darmstadt. The letter was evidently intended to accompany a letter of introduction by Afanasy Fet and was written before the two men met.</li><li>Paris, 5 May [1877], in French (SLA-Rhyn-10-p/02). Probable recipient: Arthur Ballue (1835–1894), publisher and proprietor of <em>Musée universel</em>. Turgenev returned the first galley corrected and arranged for Louis Viardot to read the rest if necessary.</li></ol><p>This is the first publication from a pilot study of large-scale archival discovery using large language models and AI agents. The letters were found by filtering the e-manuscripta catalogue (103,942 records) for letters by Russian authors with unidentified recipients. The recipients were identified from Turgenev's published correspondence, biographical sources and the journal itself. The use of AI tools is described in the README.</p><p>The edition includes digital facsimiles, TEI XML transcriptions, Russian translations with commentary, linked data documenting the identifications and their evidence, letter metadata in CMIF, and the sheet of notes preserved with the 1860 letter. The full text with notes is available as a PDF.</p><p>Source: Schweizerisches Literaturarchiv, Sammlung Hans Rhyn, SLA-Rhyn-10-p/01 and SLA-Rhyn-10-p/02. The encoding, translations, notes and linked data are released under CC BY 4.0. I am grateful to Margit Gigerl (SLA) for information about the letters and an additional scan.</p>",
+  "creators": [
+    {
+      "name": "Levchenko, Mariia",
+      "affiliation": "University of Bologna",
+      "orcid": "0009-0008-2649-0729"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "scholarly digital edition",
+    "Ivan Turgenev",
+    "letters",
+    "Georg August Baur",
+    "Arthur Ballue",
+    "Afanasy Fet",
+    "Musée universel",
+    "Le Ferrailleur",
+    "Swiss Literary Archives",
+    "TEI",
+    "linked open data",
+    "CMIF",
+    "archival discovery",
+    "large language models"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.7891/e-manuscripta-71273",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "10.7891/e-manuscripta-71277",
+      "relation": "isDerivedFrom"
+    }
+  ]
+}

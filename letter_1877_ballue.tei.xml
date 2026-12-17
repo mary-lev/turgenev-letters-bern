@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ivan Turgenev to Arthur Ballue (probable recipient), Paris, 5 May 1877</title>
+        <author ref="https://d-nb.info/gnd/118643010">Ivan Turgenev</author>
+        <editor xml:id="levchenko" ref="https://orcid.org/0009-0008-2649-0729">Mariia Levchenko</editor>
+        <respStmt>
+          <resp>preliminary transcription, encoding and Russian translation</resp>
+          <name type="software" xml:id="claude">Claude Opus 5.5 (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Mariia Levchenko</publisher>
+        <idno type="URL">https://github.com/mary-lev/turgenev-letters-bern</idno>
+        <date when="2026-12-17">17 December 2026</date>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Encoding, translation and notes: CC BY 4.0. The letter and its images are in the public domain.</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <country>Switzerland</country>
+            <settlement>Bern</settlement>
+            <repository>Schweizerisches Literaturarchiv</repository>
+            <collection>Sammlung Hans Rhyn</collection>
+            <idno type="shelfmark">SLA-Rhyn-10-p/02</idno>
+            <altIdentifier><idno type="DOI">10.7891/e-manuscripta-71277</idno></altIdentifier>
+            <altIdentifier><idno type="URL">https://www.helveticarchives.ch/detail.aspx?ID=1102893</idno></altIdentifier>
+          </msIdentifier>
+          <msContents><textLang mainLang="fr">French</textLang></msContents>
+          <physDesc><objectDesc><supportDesc><support><p>One folded sheet, 100 × 126 mm, ink; two pages written.</p></support></supportDesc></objectDesc></physDesc>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>This edition is the first publication resulting from a pilot study of large-scale archival discovery using large language models and AI agents. The project aims to identify previously unrecorded or insufficiently described manuscripts by Russian writers in publicly accessible European archival and library catalogues.</p>
+        <p>The letter was located through a systematic analysis of catalogue metadata harvested from e-manuscripta and comparison with published editions of Turgenev's correspondence.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>The diplomatic transcription preserves the original spelling, capitalisation, punctuation, line breaks and page breaks. Regularised readings and expansions of abbreviations are encoded alongside the original forms using the choice element.</p>
+        <p>Doubtful readings: “du” before “Ferrailleur” (page 1) could be read “de”; “prierai” (page 2) could be read “prierais”; the comma and short dash after “époque” (page 1) could be read as a semicolon; the superscript in “Mr” (page 2) is reduced to a stroke.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="fr">French</language><language ident="ru">Russian (translation)</language></langUsage>
+      <correspDesc key="SLA-Rhyn-10-p/02" ref="https://doi.org/10.7891/e-manuscripta-71277">
+        <correspAction type="sent">
+            <persName ref="https://d-nb.info/gnd/118643010">Ivan Turgenev</persName>
+            <placeName ref="https://sws.geonames.org/2988507/">Paris</placeName>
+            <date when="1877-05-05" evidence="internal external" cert="high" resp="#levchenko"/>
+        </correspAction>
+        <correspAction type="received">
+            <persName ref="https://data.bnf.fr/ark:/12148/cb102991642" evidence="internal external" cert="medium" resp="#levchenko">Arthur Ballue</persName>
+            <placeName ref="https://sws.geonames.org/2988507/" evidence="conjecture">Paris</placeName>
+        </correspAction>
+        <note>The letter does not name its recipient. It gives the weekday, day and month; only the year is supplied by the editor. Arthur Ballue is probable, not certain: he is the only person the journal «Musée universel» names as responsible for it in May 1877. The year follows from the weekday, from letter No. 4721 (ПССиП(2), Письма, т. 15, кн. 2) and from the publication of «Le Ferrailleur». See claims c3 and c4 in letters.trig.</note>
+      </correspDesc>
+    </profileDesc>
+    <revisionDesc status="published">
+      <change when="2026-12-17">Draft transcription and encoding; Russian translation added.</change>
+      <change when="2026-12-17" who="#levchenko">Transcription checked against the facsimiles; translation and notes revised.</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="s1" lrx="2527" lry="3186" ulx="0" uly="0">
+      <graphic url="SLA-Rhyn-10-p-02_1.jpg" width="2527px" height="3186px"/>
+      <graphic url="https://www.e-manuscripta.ch/i3f/v20/1952938/full/full/0/default.jpg"/>
+    </surface>
+    <surface xml:id="s2" lrx="2527" lry="3186" ulx="0" uly="0">
+      <graphic url="SLA-Rhyn-10-p-02_2.jpg" width="2527px" height="3186px"/>
+      <graphic url="https://www.e-manuscripta.ch/i3f/v20/1952939/full/full/0/default.jpg"/>
+    </surface>
+  </facsimile>
+  <text xml:lang="fr">
+    <body>
+      <div type="letter">
+        <pb n="1" facs="#s1"/>
+        <opener>
+          <dateline><lb/><hi rend="underline"><address><addrLine>50, Rue de Douai.</addrLine></address></hi>
+            <lb/><date when="1877-05-05" evidence="internal external" cert="high" resp="#levchenko">Samedi, 5 Mai.</date></dateline>
+          <salute><lb/>Monsieur,</salute>
+        </opener>
+        <p><lb/>J'ai reçu aujourd'hui
+          <lb/>le premier placard <unclear cert="high">du</unclear> “<title ref="https://www.wikidata.org/entity/Q3548394">Ferrailleur</title>”
+          <lb/>et après l'avoir corrigé, je l'ai
+          <lb/>renvoyé à l'Imprimerie. — Je
+          <lb/>ne retiendrai pas plus long<pc force="weak">-</pc><lb break="no"/>temps les autres; seulement
+          <lb/>je crois devoir vous avertir
+          <lb/>que je quitte <placeName ref="https://sws.geonames.org/2988507/">Paris</placeName> le <date when="1877-05-13"><hi rend="underline">13 Mai</hi></date>;
+          <lb/>si vous désirez que je corrige
+          <lb/>le tout — il faudra me l'en<lb break="no"/>voyer avant cette époque<unclear cert="medium">, —</unclear> sinon
+          <pb n="2" facs="#s2"/><lb/>je vous <unclear cert="medium">prierai</unclear> d'adresser les
+          <lb/>placards restants à mon ami
+          <lb/><choice><abbr>M<hi rend="superscript">r</hi></abbr><expan>Monsieur</expan></choice> <persName ref="https://d-nb.info/gnd/117396931">Louis Viardot</persName> (demeurant
+          <lb/>aussi Rue de Douai 50) — <choice><orig>au quel</orig><reg>auquel</reg></choice>
+          <lb/>je donnerai mes instructions et
+          <lb/>qui veut bien se charger de la
+          <lb/>besogne. —</p>
+        <closer>
+          <salute><lb/>Agréez, Monsieur, l'assurance
+            <lb/>de mes meilleurs sentiments</salute>
+          <signed><lb/><persName ref="https://d-nb.info/gnd/118643010">Ivan Tourguéneff</persName></signed>
+        </closer>
+      </div>
+    </body>
+    <back>
+      <div type="translation" xml:lang="ru" resp="#levchenko #claude">
+        <opener><dateline>Улица Дуэ, 50. Суббота, 5 мая.</dateline><salute>Милостивый государь!</salute></opener>
+        <p>Сегодня я получил первую гранку «Бретера» и, выправив ее, отослал обратно в типографию. — Остальные я буду возвращать так же скоро. Считаю только нужным предупредить вас, что 13 мая уезжаю из Парижа. Если вы желаете, чтобы я сам выправил всю корректуру, — надо будет прислать мне ее до моего отъезда. В противном случае попрошу вас высылать остальные гранки моему другу г-ну Луи Виардо (он живет там же, где и я, на улице Дуэ, 50), которому я дам необходимые указания и который любезно согласился взять на себя этот труд. —</p>
+        <closer><salute>Примите, милостивый государь, уверение в моих лучших чувствах.</salute><signed>Иван Тургенев</signed></closer>
+      </div>
+    </back>
+  </text>
+</TEI>

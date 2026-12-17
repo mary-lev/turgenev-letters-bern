@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/TEI-Correspondence-SIG/CMIF/master/schema/cmi-customization.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Two letters by Ivan Turgenev in the Swiss Literary Archives (1860 and 1877): identification of the recipients, TEI transcriptions and Russian translations</title>
+        <editor>Mariia Levchenko</editor>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>
+          <ref target="https://github.com/mary-lev/turgenev-letters-bern">Mariia Levchenko</ref>
+        </publisher>
+        <idno type="url">https://raw.githubusercontent.com/mary-lev/turgenev-letters-bern/main/letters.cmif.xml</idno>
+        <date when="2026-12-17"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">This file is licensed under the terms of the Creative-Commons-License CC-BY 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="online" xml:id="e394a0d6-c55e-42e8-bee2-12c98c0c51db">Mariia Levchenko, Two letters by Ivan Turgenev in the Swiss Literary Archives (1860 and 1877): identification of the recipients, TEI transcriptions and Russian translations. GitHub, https://github.com/mary-lev/turgenev-letters-bern</bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <!-- Baur is not named in the letter (evidence="conjecture"); the identification is secure, so there is no cert="low". -->
+      <correspDesc key="SLA-Rhyn-10-p/01" ref="https://doi.org/10.7891/e-manuscripta-71273" source="#e394a0d6-c55e-42e8-bee2-12c98c0c51db">
+        <correspAction type="sent">
+          <persName ref="http://d-nb.info/gnd/118643010">Ivan Turgenev</persName>
+          <placeName ref="https://www.geonames.org/2953339">Soden (Bad Soden am Taunus)</placeName>
+          <date when="1860-06-22"/>
+        </correspAction>
+        <correspAction type="received">
+          <persName ref="http://d-nb.info/gnd/1102263699" evidence="conjecture">Georg August Baur</persName>
+          <placeName ref="https://www.geonames.org/2938913" evidence="conjecture">Darmstadt</placeName>
+        </correspAction>
+      </correspDesc>
+      <!-- Ballue is not named in the letter; the identification is probable, not certain. CMIF allows only cert="low"; the TEI file has cert="medium". -->
+      <correspDesc key="SLA-Rhyn-10-p/02" ref="https://doi.org/10.7891/e-manuscripta-71277" source="#e394a0d6-c55e-42e8-bee2-12c98c0c51db">
+        <correspAction type="sent">
+          <persName ref="http://d-nb.info/gnd/118643010">Ivan Turgenev</persName>
+          <placeName ref="https://www.geonames.org/2988507">Paris</placeName>
+          <date when="1877-05-05"/>
+        </correspAction>
+        <correspAction type="received">
+          <persName ref="https://data.bnf.fr/ark:/12148/cb102991642" evidence="conjecture" cert="low">Arthur Ballue</persName>
+          <placeName ref="https://www.geonames.org/2988507" evidence="conjecture">Paris</placeName>
+        </correspAction>
+      </correspDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p/>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ivan Turgenev to Georg August Baur, Soden, 22 June 1860</title>
+        <author ref="https://d-nb.info/gnd/118643010">Ivan Turgenev</author>
+        <editor xml:id="levchenko" ref="https://orcid.org/0009-0008-2649-0729">Mariia Levchenko</editor>
+        <respStmt>
+          <resp>preliminary transcription, encoding and Russian translation</resp>
+          <name type="software" xml:id="claude">Claude Opus 5.5 (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Mariia Levchenko</publisher>
+        <idno type="URL">https://github.com/mary-lev/turgenev-letters-bern</idno>
+        <date when="2026-12-17">17 December 2026</date>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Encoding, translation and notes: CC BY 4.0. The letter and its images are in the public domain.</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <country>Switzerland</country>
+            <settlement>Bern</settlement>
+            <repository>Schweizerisches Literaturarchiv</repository>
+            <collection>Sammlung Hans Rhyn</collection>
+            <idno type="shelfmark">SLA-Rhyn-10-p/01</idno>
+            <altIdentifier><idno type="DOI">10.7891/e-manuscripta-71273</idno></altIdentifier>
+            <altIdentifier><idno type="URL">https://www.helveticarchives.ch/detail.aspx?ID=1102672</idno></altIdentifier>
+          </msIdentifier>
+          <msContents><textLang mainLang="de">German</textLang></msContents>
+          <physDesc><objectDesc><supportDesc><support><p>One folded sheet, 168 × 205 mm, ink; two pages written. Embossed monogram “JT” at the head.</p></support></supportDesc></objectDesc><additions><p>Pencil note at the top left of the first page, in another hand: <q>aus AK 14 96<unclear>8</unclear></q>. Its significance is unclear; it may refer to another auction or catalogue.</p></additions><accMat facs="#s3">
+            <p>A folded sheet of blue paper preserved with the letter bears pencil notes, probably in Hans Rhyn's hand, and a cutting from an unidentified auction catalogue. Neither names the recipient.</p>
+            <p>Pencil: <quote xml:lang="fr"><lb/><hi rend="underline">Turgenjeff</hi> 0<lb/>L. a. s. 2 pp. in-12°</quote>; at the bottom right: <quote>30-</quote></p>
+            <p>Cutting: <quote xml:lang="de"><lb/>304 <hi rend="bold">Turgenjew, J.</hi> L. a. s. «J. v. Turgeneff». (deutsch) Soden, 22. VI. 1860.<lb/>1½ S. Kl.-4°. (45.—)<lb/>Betrifft «die gefällige Besorgung eines guten Jagdhundes». – Gefaltet.</quote></p>
+          </accMat></physDesc>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>This edition is the first publication resulting from a pilot study of large-scale archival discovery using large language models and AI agents. The project aims to identify previously unrecorded or insufficiently described manuscripts by Russian writers in publicly accessible European archival and library catalogues.</p>
+        <p>The letter was located through a systematic analysis of catalogue metadata harvested from e-manuscripta and comparison with published editions of Turgenev's correspondence.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>The diplomatic transcription preserves the original spelling, capitalisation, punctuation, line breaks and page breaks. Regularised readings and expansions of abbreviations are encoded alongside the original forms using the choice element.</p>
+        <p>Doubtful readings: “zukommen” (page 1) is written as one word; the last digit of the pencil note is doubtful.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="de">German</language><language ident="ru">Russian (translation)</language></langUsage>
+      <correspDesc key="SLA-Rhyn-10-p/01" ref="https://doi.org/10.7891/e-manuscripta-71273">
+        <correspAction type="sent">
+            <persName ref="https://d-nb.info/gnd/118643010">Ivan Turgenev</persName>
+            <placeName ref="https://sws.geonames.org/2953339/">Soden (Bad Soden am Taunus)</placeName>
+            <date when="1860-06-22"/>
+        </correspAction>
+        <correspAction type="received">
+            <persName ref="https://d-nb.info/gnd/1102263699" evidence="internal external" cert="high" resp="#levchenko">Georg August Baur</persName>
+            <placeName ref="https://sws.geonames.org/2938913/" evidence="conjecture">Darmstadt</placeName>
+        </correspAction>
+        <note>The letter does not name its recipient. The identification is secure: it rests on Turgenev's letters to Fet, Nos. 1014, 1029, 1031 and 1052, and on No. 1036 (И. С. Тургенев, ПССиП(2), Письма, т. 4), and on biographical sources. See claim c1 in letters.trig.</note>
+      </correspDesc>
+    </profileDesc>
+    <revisionDesc status="published">
+      <change when="2026-12-17">Draft transcription and encoding; Russian translation and accompanying material added.</change>
+      <change when="2026-12-17" who="#levchenko">Transcription checked against the facsimiles; translation and notes revised.</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="s1" lrx="4256" lry="5194" ulx="0" uly="0">
+      <graphic url="SLA-Rhyn-10-p-01_1.jpg" width="4256px" height="5194px"/>
+      <graphic url="https://www.e-manuscripta.ch/i3f/v20/1952914/full/full/0/default.jpg"/>
+    </surface>
+    <surface xml:id="s2" lrx="4256" lry="5194" ulx="0" uly="0">
+      <graphic url="SLA-Rhyn-10-p-01_2.jpg" width="4256px" height="5194px"/>
+      <graphic url="https://www.e-manuscripta.ch/i3f/v20/1952915/full/full/0/default.jpg"/>
+    </surface>
+    <surface xml:id="s3" lrx="2480" lry="3508" ulx="0" uly="0">
+      <desc>Accompanying material: blue sheet with pencil notes and a pasted cutting. Scan supplied by the SLA.</desc>
+      <graphic url="SLA-Rhyn-10-p-01_Beilage.jpg" width="2480px" height="3508px"/>
+    </surface>
+  </facsimile>
+  <text xml:lang="de">
+    <body>
+      <div type="letter">
+        <pb n="1" facs="#s1"/>
+        <opener>
+          <dateline><lb/><hi rend="underline"><placeName ref="https://sws.geonames.org/2953339/">Soden</placeName>.</hi>
+            <lb/><date when="1860-06-22">d. 22 Juni 1860.</date></dateline>
+          <salute><lb/>Werthester Herr!</salute>
+        </opener>
+        <p><lb/>Ich erlaube mir dem Schreiben
+          <lb/><rs type="person" ref="https://d-nb.info/gnd/118686925" cert="high">meines Freundes</rs> einige Zeilen beizu<pc force="weak">-</pc><lb break="no"/>legen, um Sie selbst noch um die gefäl<pc force="weak">-</pc><lb break="no"/>lige Besorgung eines guten Jagdhundes
+          <lb/>zu ersuchen. — Sollten Sie die Güte haben
+          <lb/>meinen Wünschen zu entsprechen, so
+          <lb/>bitte Ich Sie, mich durch ein Paar
+          <lb/>Zeilen benachrichtigen zu wollen — und
+          <lb/>werde Ich mir dann ein Vergnügen
+          <lb/>daraus machen selbst nach <placeName ref="https://sws.geonames.org/2938913/">Darmstadt</placeName>
+          <lb/><choice><orig>zukommen</orig><reg>zu kommen</reg></choice>, um bei dieser Gelegenheit
+          <lb/>Ihre, mir sehr werthe, Bekanntschaft
+          <lb/>zu machen. —</p>
+        <closer>
+          <salute><lb/>Indem Ich Sie im Voraus
+            <pb n="2" facs="#s2"/><lb/>meines besten Danks versichere,
+            <lb/>zeichne Ich hochachtungsvoll
+            <lb/>Ihr ergebenster Diener</salute>
+          <signed><lb/><persName ref="https://d-nb.info/gnd/118643010">J. v. Turgeneff</persName>.</signed>
+        </closer>
+        <postscript>
+          <p><lb/>Meine Adresse ist: bei Herrn <persName>August
+            <lb/>Weber</persName>, an den Wiesen. — Ich bleibe hier
+            <lb/>im Ganzen noch ungefähr drei Wochen.</p>
+        </postscript>
+      </div>
+    </body>
+    <back>
+      <div type="translation" xml:lang="ru" resp="#levchenko #claude">
+        <opener><dateline>Соден. 22 июня 1860.</dateline><salute>Милостивый государь!</salute></opener>
+        <p>Позволяю себе прибавить несколько строк к письму моего друга, чтобы и от себя просить вас об одолжении — достать мне хорошую охотничью собаку. — Если вы будете так добры исполнить мою просьбу, известите меня об этом в двух словах — и я тогда с удовольствием сам приеду в Дармштадт и воспользуюсь случаем познакомиться с вами, чего мне очень хотелось бы. —</p>
+        <closer><salute>Заранее приношу вам мою искреннюю благодарность и остаюсь с совершенным почтением<lb/>ваш покорнейший слуга</salute><signed>И. Тургенев.</signed></closer>
+        <postscript><p>Мой адрес: у г-на Августа Вебера, <foreign xml:lang="de">an den Wiesen</foreign>. — Я пробуду здесь еще недели три.</p></postscript>
+      </div>
+    </back>
+  </text>
+</TEI>

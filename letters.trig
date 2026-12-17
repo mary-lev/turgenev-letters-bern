@@ -1,0 +1,138 @@
+# Two letters by Ivan Turgenev (SLA, Sammlung Hans Rhyn): descriptions and claims as linked data.
+# What the catalogue and the letter say stands in the default graph.
+# Each scholarly claim stands in a graph of its own, so nobody has to accept it in order to use the rest.
+@prefix :        <https://github.com/mary-lev/turgenev-letters-bern#> .
+@prefix file:    <https://raw.githubusercontent.com/mary-lev/turgenev-letters-bern/main/> .
+@prefix schema:  <https://schema.org/> .
+@prefix hico:    <http://purl.org/emmedi/hico/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix cito:    <http://purl.org/spar/cito/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix gnd:     <https://d-nb.info/gnd/> .
+@prefix wd:      <http://www.wikidata.org/entity/> .
+
+### The letters
+:letter1 a schema:Message, schema:ArchiveComponent ;
+  schema:identifier "SLA-Rhyn-10-p/01" ; schema:sameAs <https://doi.org/10.7891/e-manuscripta-71273> ;
+  schema:url <https://www.helveticarchives.ch/detail.aspx?ID=1102672> ;
+  schema:sender gnd:118643010 ; schema:dateSent "1860-06-22"^^xsd:date ; schema:locationCreated <https://sws.geonames.org/2953339/> ;
+  schema:inLanguage "de" ; schema:holdingArchive :sla ; schema:mentions <https://sws.geonames.org/2938913/> ;
+  schema:subjectOf <https://www.e-manuscripta.ch/i3f/v20/1952913/manifest> ;
+  schema:encoding file:letter_1860_baur.tei.xml ; schema:image file:SLA-Rhyn-10-p-01_1.jpg, file:SLA-Rhyn-10-p-01_2.jpg .
+:letter2 a schema:Message, schema:ArchiveComponent ;
+  schema:identifier "SLA-Rhyn-10-p/02" ; schema:sameAs <https://doi.org/10.7891/e-manuscripta-71277> ;
+  schema:url <https://www.helveticarchives.ch/detail.aspx?ID=1102893> ;
+  schema:sender gnd:118643010 ; schema:locationCreated <https://sws.geonames.org/2988507/> ;
+  schema:inLanguage "fr" ; schema:holdingArchive :sla ; schema:mentions gnd:117396931, :ferrailleur ;
+  schema:subjectOf <https://www.e-manuscripta.ch/i3f/v20/1952937/manifest> ;
+  schema:encoding file:letter_1877_ballue.tei.xml ; schema:image file:SLA-Rhyn-10-p-02_1.jpg, file:SLA-Rhyn-10-p-02_2.jpg .
+
+### The material kept with the 1860 letter
+:letter1-enclosures a schema:ArchiveComponent ; rdfs:label "Material kept with SLA-Rhyn-10-p/01: blue sheet with pencil notes and a cutting from an unidentified sale catalogue"@en ;
+  schema:about :letter1 ; schema:holdingArchive :sla ; schema:image file:SLA-Rhyn-10-p-01_Beilage.jpg ;
+  schema:text "Turgenjeff 0 / L. a. s. 2 pp. in-12° / 30-", "304 Turgenjew, J. L. a. s. «J. v. Turgeneff». (deutsch) Soden, 22. VI. 1860. 1½ S. Kl.-4°. (45.—) Betrifft «die gefällige Besorgung eines guten Jagdhundes». – Gefaltet."@de .
+
+### The Russian translations
+:letter1-ru a schema:CreativeWork ; schema:inLanguage "ru" ; schema:translationOfWork :letter1 ; schema:encoding file:letters_ru.md, file:letter_1860_baur.tei.xml ; prov:wasAttributedTo :editor, :claude .
+:letter2-ru a schema:CreativeWork ; schema:inLanguage "ru" ; schema:translationOfWork :letter2 ; schema:encoding file:letters_ru.md, file:letter_1877_ballue.tei.xml ; prov:wasAttributedTo :editor, :claude .
+
+### The claims
+:c1 { :letter1 schema:recipient gnd:1102263699 . }
+:c3 { :letter2 schema:recipient <https://data.bnf.fr/ark:/12148/cb102991642> . }
+:c4 { :letter2 schema:dateSent "1877-05-05"^^xsd:date . }
+:c6 { :ferrailleur schema:contributor gnd:118643010 . }
+:c7 { :letter1 schema:mentions gnd:118686925 . }
+
+### How each claim was made
+:c1 rdfs:label "The recipient of the 1860 letter is Georg August Baur"@en ; :certainty :secure ; prov:wasGeneratedBy :act1 .
+:act1 a hico:InterpretationAct ; prov:wasAssociatedWith :editor, :claude ; prov:startedAtTime "2026-12-13T00:00:00Z"^^xsd:dateTime ;
+  hico:hasInterpretationType :recipient-identification ; hico:hasInterpretationCriterion :other-letters, :content ; hico:isExtractedFrom :letter1 ;
+  cito:citesAsEvidence :no1014, :no1029, :no1031, :no1036, :no1052, :no1497, :hessische-biografie-baur, :ziegengeist-1986, :lmu-chronik-1896-97, :adressbuch-1860 ;
+  cito:disagreesWith :letopis-1859-1862 ;
+  dcterms:description "Turgenev adds his lines to a letter from a friend and asks for a hunting dog. Fet had sent him an introduction to Baur nine days earlier; the same address stands in a letter of the same day; in July Turgenev reports meeting Baur and buying a dog. These letters give the surname only; the commentary to No. 1497 and the Hessische Biografie identify Georg August Baur, Oberforstrat in Darmstadt and a keen hunter; the Darmstadt address book for 1860 (p. 5) lists «[Baur], Aug., Oberforstrath. Bleichstr. F 109». The index of the Летопись for 1859–1862 (p. 606) names Franz Adolf Gregor von Baur (1830–1897) instead, but he taught in Bohemia until 21 March 1860, had his office in Gießen from 18 May and became Oberförster at Mitteldick only on 12 September 1860, while Turgenev mentions Fet's forester in Darmstadt on 12 May."@en .
+:c3 rdfs:label "The recipient of the 1877 letter is Arthur Ballue"@en ; :certainty :probable ; prov:wasGeneratedBy :act3 .
+:act3 a hico:InterpretationAct ; prov:wasAssociatedWith :editor, :claude ; prov:startedAtTime "2026-12-13T00:00:00Z"^^xsd:dateTime ;
+  hico:hasInterpretationType :recipient-identification ; hico:hasInterpretationCriterion :publication, :content ; hico:isExtractedFrom :letter2 ;
+  cito:citesAsEvidence :musee-universel-10 ;
+  dcterms:description "The recipient decides where the proofs are sent and does not know Louis Viardot. The journal names A. Ballue as Propriétaire-Gérant and no other editor. The letter names no one, so another member of the editorial office is possible."@en .
+:c4 rdfs:label "The second letter was written in 1877"@en ; :certainty :secure ; prov:wasGeneratedBy :act4 .
+:act4 a hico:InterpretationAct ; prov:wasAssociatedWith :editor, :claude ; prov:startedAtTime "2026-12-13T00:00:00Z"^^xsd:dateTime ;
+  hico:hasInterpretationType :dating ; hico:hasInterpretationCriterion :calendar, :other-letters, :publication ; hico:isExtractedFrom :letter2 ;
+  cito:citesAsEvidence :no4721, :musee-universel-10 ;
+  dcterms:description "The letter gives only Saturday, 5 May. That weekday fits 1877; No. 4721 gives 13 May 1877 as the day set for the departure; the first instalment stands in an issue closed on 8 May 1877."@en .
+:c6 rdfs:label "Turgenev corrected the first galley of «Le Ferrailleur» himself"@en ; :certainty :secure ; prov:wasGeneratedBy :act6 .
+:act6 a hico:InterpretationAct ; prov:wasAssociatedWith :editor, :claude ; prov:startedAtTime "2026-12-13T00:00:00Z"^^xsd:dateTime ;
+  hico:hasInterpretationType :work-history ; hico:hasInterpretationCriterion :content ; hico:isExtractedFrom :letter2 ;
+  dcterms:description "Stated in the letter. Who made the translation is not known."@en .
+:c7 rdfs:label "The friend in the 1860 letter is Afanasy Fet"@en ; :certainty :secure ; prov:wasGeneratedBy :act7 .
+:act7 a hico:InterpretationAct ; prov:wasAssociatedWith :editor, :claude ; prov:startedAtTime "2026-12-13T00:00:00Z"^^xsd:dateTime ;
+  hico:hasInterpretationType :person-identification ; hico:hasInterpretationCriterion :other-letters ; hico:isExtractedFrom :letter1 ;
+  cito:citesAsEvidence :no1014, :no1029, :no1031 ;
+  dcterms:description "Turgenev asked Fet for a letter to the forester in Darmstadt and thanked him for it on 1 (13) June 1860."@en .
+
+### What was searched without finding the letters (claims c2 and c5)
+:search1 a prov:Activity ; rdfs:label "Search for the 1860 letter"@en ; prov:wasAssociatedWith :editor, :claude ; prov:endedAtTime "2026-12-17T00:00:00Z"^^xsd:dateTime ;
+  prov:used :edition-1-16, :first-edition-4, :first-edition-12-13, :letopis-1859-1862, :journals ; :didNotFind :letter1 ; :notChecked "Volume 17 of the second edition (cited as in press in 2024), volume 18 and the addenda; most issues of Cahiers Ivan Tourguéniev and «Спасский вестник»"@en .
+:search2 a prov:Activity ; rdfs:label "Search for the 1877 letter"@en ; prov:wasAssociatedWith :editor, :claude ; prov:endedAtTime "2026-12-17T00:00:00Z"^^xsd:dateTime ;
+  prov:used :edition-1-16, :first-edition-12-13, :letopis-1876-1883, :journals ; :didNotFind :letter2 ; :notChecked "Volume 17 of the second edition (cited as in press in 2024), volume 18 and the addenda; most issues of Cahiers Ivan Tourguéniev and «Спасский вестник»"@en .
+
+### People, places, works
+gnd:118643010 a schema:Person ; schema:name "Ivan Turgenev" ; schema:sameAs wd:Q42831 .
+gnd:1102263699 a schema:Person ; schema:name "Georg August Baur" ; schema:sameAs wd:Q55684261 .
+gnd:118686925 a schema:Person ; schema:name "Afanasy Fet" ; schema:sameAs wd:Q314212 .
+gnd:117396931 a schema:Person ; schema:name "Louis Viardot" ; schema:sameAs wd:Q584292 .
+<https://data.bnf.fr/ark:/12148/cb102991642> a schema:Person ; schema:name "Arthur Ballue" ; schema:sameAs wd:Q13080813 .
+<https://sws.geonames.org/2953339/> a schema:Place ; schema:name "Bad Soden am Taunus" .
+<https://sws.geonames.org/2938913/> a schema:Place ; schema:name "Darmstadt" .
+<https://sws.geonames.org/2988507/> a schema:Place ; schema:name "Paris" .
+:sla a schema:ArchiveOrganization ; schema:name "Schweizerisches Literaturarchiv" .
+:ferrailleur a schema:CreativeWork ; schema:name "Le Ferrailleur" ; schema:inLanguage "fr" ; schema:translationOfWork wd:Q3548394 ; schema:isPartOf :musee-universel-10 .
+wd:Q3548394 a schema:CreativeWork ; schema:name "Бретер"@ru .
+
+### Sources
+:musee-universel-10 a schema:PublicationVolume ; schema:name "Musée universel, tome X, 1877" ; schema:url <https://gallica.bnf.fr/ark:/12148/bpt6k57786376> .
+:edition a schema:Book ; schema:name "И. С. Тургенев. Полное собрание сочинений и писем в 30 т. Письма"@ru .
+:edition-1-16 a schema:Collection ; schema:name "Письма, т. 1–16 (кн. 2)"@ru ; schema:isPartOf :edition .
+:edition-15-2 a schema:PublicationVolume ; schema:name "Письма, т. 15, кн. 2"@ru ; schema:isPartOf :edition .
+:first-edition a schema:Book ; schema:name "И. С. Тургенев. Полное собрание сочинений и писем в 28 т. Письма"@ru .
+:first-edition-4 a schema:PublicationVolume ; schema:name "Письма, т. 4"@ru ; schema:isPartOf :first-edition .
+:first-edition-12-13 a schema:Collection ; schema:name "Письма, т. 12–13"@ru ; schema:isPartOf :first-edition .
+:journals a schema:Collection ; schema:name "Русская литература, 1986–2026; Тургеневский сборник, 1–5 (1964–1969); И. С. Тургенев. Новые исследования и материалы, 1–5 (2009–2024); Тургеневские чтения, nos. 1 and 3–10" .
+:no1014 a schema:Message ; schema:name "Turgenev to Fet, No. 1014, 30 April (12 May) 1860" ; schema:isPartOf :edition-1-16 .
+:no1029 a schema:Message ; schema:name "Turgenev to Fet, No. 1029, 27 May (8 June) 1860" ; schema:isPartOf :edition-1-16 .
+:no1031 a schema:Message ; schema:name "Turgenev to Fet, No. 1031, 1 (13) June 1860" ; schema:isPartOf :edition-1-16 .
+:no1036 a schema:Message ; schema:name "Turgenev to V. Ya. Kartashevskaya, No. 1036, 10 (22) June 1860" ; schema:isPartOf :edition-1-16 .
+:no1052 a schema:Message ; schema:name "Turgenev to Fet, No. 1052, July 1860" ; schema:isPartOf :edition-1-16 .
+:no1497 a schema:Message ; schema:name "Turgenev to Georg August Baur, No. 1497, 26 August (7 September) 1863" ; schema:isPartOf :edition-1-16 .
+:ziegengeist-1986 a schema:ScholarlyArticle ; schema:name "G. Ziegengeist, Unbeachtete Zeugnisse aus Turgenevs Korrespondenz von 1863 bis 1883, Zeitschrift für Slawistik 31 (1986), 233–264" ; schema:sameAs <https://doi.org/10.1524/slaw.1986.31.16.233> .
+:hessische-biografie-baur a schema:CreativeWork ; schema:name "Baur, Georg August, Hessische Biografie, no. 4762" ; schema:url <https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/4762> .
+:adressbuch-1860 a schema:Book ; schema:name "Address book of Darmstadt, 1860" ; schema:url <https://tudigit.ulb.tu-darmstadt.de/show/Zs-4159-1860/49> .
+:lmu-chronik-1896-97 a schema:Book ; schema:name "Chronik der Ludwig-Maximilians-Universität München für das Jahr 1896/97" ; schema:url <https://epub.ub.uni-muenchen.de/13620/1/lmu_chronik_1896_97.pdf> .
+:letopis-1859-1862 a schema:Book ; schema:name "Летопись жизни и творчества И. С. Тургенева (1859–1862). СПб., 2018"@ru .
+:letopis-1876-1883 a schema:Book ; schema:name "Летопись жизни и творчества И. С. Тургенева (1876–1883). 2003"@ru .
+:no4721 a schema:Message ; schema:name "Turgenev to E. I. Ragozin, No. 4721, 1 (13) May 1877" ; schema:isPartOf :edition-15-2 .
+
+### Who
+:editor a prov:Person ; schema:name "Mariia Levchenko" ; schema:sameAs <https://orcid.org/0009-0008-2649-0729> .
+:claude a prov:SoftwareAgent ; schema:name "Claude Opus 5.5 (Anthropic)" .
+
+### Types and criteria (HiCO)
+:recipient-identification a hico:InterpretationType ; rdfs:label "identification of the recipient"@en .
+:person-identification a hico:InterpretationType ; rdfs:label "identification of a person mentioned"@en .
+:dating a hico:InterpretationType ; rdfs:label "dating"@en .
+:work-history a hico:InterpretationType ; rdfs:label "history of a text"@en .
+:other-letters a hico:InterpretationCriterion ; rdfs:label "other letters by the same writer"@en .
+:content a hico:InterpretationCriterion ; rdfs:label "content of the letter"@en .
+:publication a hico:InterpretationCriterion ; rdfs:label "circumstances of publication"@en .
+:calendar a hico:InterpretationCriterion ; rdfs:label "calendar"@en .
+
+### Three terms of our own, for what the vocabularies used here do not cover
+:certainty a rdf:Property ; rdfs:label "certainty"@en ; rdfs:comment "How sure the claim is, in the judgement of the person who makes it."@en .
+:didNotFind a rdf:Property ; rdfs:label "did not find"@en ; rdfs:comment "An item that this search looked for and did not find in the sources it used."@en .
+:notChecked a rdf:Property ; rdfs:label "not checked"@en ; rdfs:comment "Relevant sources that this search could not cover."@en .
+:secure a skos:Concept ; skos:prefLabel "secure"@en .
+:probable a skos:Concept ; skos:prefLabel "probable"@en .
