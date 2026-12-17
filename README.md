@@ -2,6 +2,8 @@
 
 Mariia Levchenko, University of Bologna. ORCID: [0009-0008-2649-0729](https://orcid.org/0009-0008-2649-0729)
 
+DOI: [10.5281/zenodo.25343275](https://doi.org/10.5281/zenodo.25343275)
+
 ## About this edition
 
 The Swiss Literary Archives (SLA) in Bern hold two letters by Ivan Turgenev in the Hans Rhyn autograph collection. Both have been digitised and are listed in the catalogue as letters to unidentified recipients (“an N.N.”).

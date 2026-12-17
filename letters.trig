@@ -1,7 +1,7 @@
 # Two letters by Ivan Turgenev (SLA, Sammlung Hans Rhyn): descriptions and claims as linked data.
 # What the catalogue and the letter say stands in the default graph.
 # Each scholarly claim stands in a graph of its own, so nobody has to accept it in order to use the rest.
-@prefix :        <https://github.com/mary-lev/turgenev-letters-bern#> .
+@prefix :        <https://doi.org/10.5281/zenodo.25343275#> .
 @prefix file:    <https://raw.githubusercontent.com/mary-lev/turgenev-letters-bern/main/> .
 @prefix schema:  <https://schema.org/> .
 @prefix hico:    <http://purl.org/emmedi/hico/> .

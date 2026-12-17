@@ -9,7 +9,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>
-          <ref target="https://github.com/mary-lev/turgenev-letters-bern">Mariia Levchenko</ref>
+          <ref target="https://doi.org/10.5281/zenodo.25343275">Mariia Levchenko</ref>
         </publisher>
         <idno type="url">https://raw.githubusercontent.com/mary-lev/turgenev-letters-bern/main/letters.cmif.xml</idno>
         <date when="2026-12-17"/>
@@ -18,7 +18,7 @@
         </availability>
       </publicationStmt>
       <sourceDesc>
-        <bibl type="online" xml:id="e394a0d6-c55e-42e8-bee2-12c98c0c51db">Mariia Levchenko, Two letters by Ivan Turgenev in the Swiss Literary Archives (1860 and 1877): identification of the recipients, TEI transcriptions and Russian translations. GitHub, https://github.com/mary-lev/turgenev-letters-bern</bibl>
+        <bibl type="online" xml:id="e394a0d6-c55e-42e8-bee2-12c98c0c51db">Mariia Levchenko, Two letters by Ivan Turgenev in the Swiss Literary Archives (1860 and 1877): identification of the recipients, TEI transcriptions and Russian translations. Zenodo, https://doi.org/10.5281/zenodo.25343275</bibl>
       </sourceDesc>
     </fileDesc>
     <profileDesc>
