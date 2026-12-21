@@ -161,12 +161,12 @@ def letter_ld(l, lang):
 
 
 def home_ld(lang, title, desc):
-    raw = REPO.replace("github.com", "raw.githubusercontent.com") + "/v1.0.1/"
+    raw = REPO.replace("github.com", "raw.githubusercontent.com") + "/v1.0.2/"
     files = [(PDF, "application/pdf"), ("letters.trig", "application/trig"), ("claims.csv", "text/csv"),
              ("letters.cmif.xml", "application/tei+xml")] + [(l["tei"], "application/tei+xml") for l in LETTERS]
     return {"@context": "https://schema.org", "@type": "Dataset", "@id": f"https://doi.org/{DOI}", "name": title,
             "description": desc, "url": BASE + ("ru/" if lang == "ru" else ""), "identifier": f"https://doi.org/{DOI}",
-            "sameAs": [f"https://doi.org/{DOI}", REPO], "creator": PERSON, "license": CC, "version": "1.0.1",
+            "sameAs": [f"https://doi.org/{DOI}", REPO], "creator": PERSON, "license": CC, "version": "1.0.2",
             "datePublished": PUBLISHED, "inLanguage": ["en", "ru", "de", "fr"], "isAccessibleForFree": True,
             "about": [TURGENEV] + [l["about"] for l in LETTERS],
             "keywords": ["Ivan Turgenev", "letters", "Georg August Baur", "Arthur Ballue", "Afanasy Fet",
@@ -217,7 +217,7 @@ def shell(lang, path, title, desc, body, ld, share, extra_head=""):
 </main>
 <footer>
 <h2>{ui['cite']}</h2>
-<p>Levchenko, M. (2026). <cite>Two letters by Ivan Turgenev in the Swiss Literary Archives (1860 and 1877): identification of the recipients, TEI transcriptions and Russian translations</cite> (v1.0.1). Zenodo. <a href="https://doi.org/{DOI}">https://doi.org/{DOI}</a></p>
+<p>Levchenko, M. (2026). <cite>Two letters by Ivan Turgenev in the Swiss Literary Archives (1860 and 1877): identification of the recipients, TEI transcriptions and Russian translations</cite> (v1.0.2). Zenodo. <a href="https://doi.org/{DOI}">https://doi.org/{DOI}</a></p>
 <p class="links"><a href="{up}{PDF}">{ui['pdf']}</a> <a href="{REPO}">{ui['data']}</a> <a href="{ORCID}">Mariia Levchenko, ORCID</a> <a href="{CC}">CC BY 4.0</a></p>
 </footer>
 </body>
