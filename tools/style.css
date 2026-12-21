@@ -1,0 +1,70 @@
+/* White page; the manuscripts carry the colour. Bona Nova for Turgenev's words and the titles, Ysabeau for the commentary.
+   Link blue is taken from the sheet kept with the 1860 letter. */
+:root { --ink: #1f1a17; --soft: #5c5753; --line: #cdd3d6; --link: #17566a; --tint: #e3f0f3; --edge: clamp(1.1rem, 5vw, 4.5rem); --side: 16rem; --gap: clamp(1.5rem, 4vw, 4rem); }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0 auto; max-width: 90rem; padding: 0 var(--edge); background: #fff; color: var(--ink); font: 450 1.2rem/1.55 "Ysabeau", system-ui, sans-serif; font-variant-numeric: lining-nums; }
+h1, h2, .name, .lines, .texts, blockquote, nav.prose { font-family: "Bona Nova", "Times New Roman", serif; }
+h1 { font-weight: 400; font-size: clamp(2.1rem, 5vw, 4rem); line-height: 1.08; letter-spacing: -.01em; margin: 0 0 1.2rem; max-width: 18em; text-wrap: balance; }
+h2 { font-weight: 400; font-size: 1.6rem; line-height: 1.2; margin: 0 0 1rem; }
+p, ul { margin: 0 0 1.1em; }
+ul { padding-left: 1.2em; }
+li { margin-bottom: .5em; }
+a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+img { max-width: 100%; height: auto; display: block; }
+
+.bar { display: flex; justify-content: space-between; gap: 1rem; padding: 1.2rem 0; }
+.slate { padding: clamp(1.5rem, 4vw, 3.5rem) 0 clamp(2.5rem, 6vw, 5rem); }
+.source { color: var(--soft); margin-bottom: 2.5rem; }
+
+/* home: the two letters */
+.letters { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); margin-top: 3rem; }
+.letter { color: var(--ink); text-decoration: none; }
+.letter span { display: block; max-width: 30rem; }
+.letter img { width: 100%; aspect-ratio: 4256 / 5194; object-fit: cover; }
+.letter .name { color: var(--link); font-size: clamp(1.4rem, 2.4vw, 1.9rem); line-height: 1.2; margin: 1.2rem 0 .5rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; text-wrap: balance; }
+.letter:hover .name { text-decoration-thickness: 2px; }
+
+/* a letter */
+.spread { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: var(--gap); align-items: start; }
+.spread + .spread { margin-top: var(--gap); }
+.lines { font-size: clamp(1.2rem, 1.75vw, 1.55rem); line-height: 1.6; margin: 0; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.texts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); max-width: 72rem; font-size: 1.35rem; line-height: 1.5; padding-bottom: clamp(2rem, 5vw, 4rem); }
+
+/* commentary: headings in the margin */
+.prose { max-width: 44rem; }
+.sheet { padding-top: 3rem; }
+.sheet .spread { grid-template-columns: minmax(0, 26rem) minmax(0, 44rem); }
+blockquote { margin: 0 0 1.2rem; padding: 1rem 1.2rem; background: var(--tint); font-size: 1.2rem; line-height: 1.5; }
+blockquote p { margin: 0; }
+.note { text-decoration: none; padding: 0 .12em; }
+.note:target { background: var(--tint); }
+.aside { color: var(--soft); font-size: .95rem; }
+.scroll { overflow-x: auto; margin: .5rem 0 2rem; }
+table { border-collapse: collapse; font-size: .95rem; line-height: 1.5; min-width: 34rem; width: 100%; }
+th, td { text-align: left; vertical-align: top; padding: .6rem 1.2rem .6rem 0; border-bottom: 1px solid var(--line); }
+code { font: inherit; }
+abbr { text-decoration: none; }
+nav.prose { font-size: 1.45rem; padding: 3rem 0; }
+footer { border-top: 1px solid var(--line); padding: 2.5rem 0 3rem; }
+footer p { max-width: 44rem; margin-bottom: .8rem; }
+.links a { margin-right: 1.4rem; display: inline-block; }
+
+@media (min-width: 1000px) {
+  .prose, footer { display: grid; grid-template-columns: var(--side) minmax(0, 44rem); column-gap: var(--gap); max-width: none; }
+  .prose > *, footer > * { grid-column: 2; }
+  .prose > h2, footer > h2 { grid-column: 1; }
+  .prose > h2:not(:first-child), .prose > h2:not(:first-child) + * { margin-top: 2rem; }
+  .sheet .prose { display: block; }
+}
+@media (max-width: 800px) {
+  .spread, .sheet .spread, .texts { grid-template-columns: minmax(0, 1fr); }
+  .prose > h2:not(:first-child) { margin-top: 2.5rem; }
+}
+@media (max-width: 560px) {
+  .letters { grid-template-columns: minmax(0, 1fr); }
+  .pair { gap: .6rem; }
+}

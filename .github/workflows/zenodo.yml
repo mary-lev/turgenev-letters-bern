@@ -1,0 +1,18 @@
+# A GitHub release prepares a new Zenodo version with separate files, as a draft.
+# Needs the repository secret ZENODO_TOKEN. Switch off Zenodo's own GitHub integration for this repository,
+# otherwise each release is also archived as a zip.
+name: Zenodo
+on:
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/zenodo_upload.py "$TAG"
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
