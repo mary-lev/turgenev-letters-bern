@@ -5,6 +5,11 @@ name: Zenodo
 on:
   release:
     types: [published]
+  workflow_dispatch:  # to repeat an upload that failed
+    inputs:
+      version:
+        description: Release tag, e.g. v1.0.2
+        required: true
 permissions:
   contents: read
 jobs:
@@ -12,7 +17,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      # A repeated upload takes the edition's files from the release, and only the script from main.
+      - if: github.event_name == 'workflow_dispatch'
+        run: git checkout "$TAG" -- . ':!tools' ':!.github'
+        env:
+          TAG: ${{ inputs.version }}
       - run: python3 tools/zenodo_upload.py "$TAG"
         env:
-          TAG: ${{ github.event.release.tag_name }}
+          TAG: ${{ github.event.release.tag_name || inputs.version }}
           ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
